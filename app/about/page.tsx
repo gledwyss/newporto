@@ -7,10 +7,10 @@ export default function About() {
   const [dark, setDark] = useState(false);
 
   const theme = {
-    background: dark ? "#2c0d0d" : "#f9f9f9", // background utama
+    background: dark ? "#2c0d0d" : "#f9f9f9", 
     text: dark ? "white" : "black",
-    cardBg: dark ? "#6b2c2c" : "white", // background card
-    accent: dark ? "pink" : "maroon", // warna judul
+    cardBg: dark ? "#6b2c2c" : "white", 
+    accent: dark ? "pink" : "maroon", 
   };
 
   return (
@@ -134,7 +134,6 @@ export default function About() {
         ))}
       </div>
 
-      {/* Hal yang tidak disuka */}
       <h2 style={{ textAlign: "center", marginBottom: 20 }}>
         Hal yang aku tidak suka
       </h2>
